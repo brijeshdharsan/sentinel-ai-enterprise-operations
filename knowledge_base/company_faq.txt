@@ -1,0 +1,25 @@
+﻿SENTINEL AI - COMPANY SUPPORT KNOWLEDGE BASE
+
+BILLING SUPPORT:
+Customers who are charged twice should contact the billing support team.
+The billing team will investigate duplicate transactions.
+Refund eligibility will be confirmed after transaction verification.
+Standard investigation time is 3 business days.
+
+TECHNICAL SUPPORT:
+Customers facing server outages should be marked as high priority.
+Complete business service outages require immediate escalation.
+Technical support investigates the issue and provides status updates.
+
+ACCOUNT SUPPORT:
+Customers who cannot access their accounts should contact account support.
+Account ownership must be verified before making account changes.
+
+SUPPORT HOURS:
+Monday to Friday: 9 AM to 6 PM.
+Saturday: 9 AM to 1 PM.
+Sunday: Closed.
+
+ESCALATION POLICY:
+Critical business outages require immediate human escalation.
+High-priority negative customer complaints require urgent review.
